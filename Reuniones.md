@@ -1,1 +1,71 @@
-26/08/2023: Hoy tuvimos la primera reunion, realizamos los primeros puntos. Los que participaron fueron:
+26/08/2023: Hoy tuvimos la primera reunion, realizamos los primeros puntos. Los que asistieron fueron:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+Kiara Parisi Nakayama - Team Developer
+Maria Belen Colado - Team Developer
+Cristina Coradini - Team Developer
+María Victoria Cuevas Barea - Team Developer
+
+28/08/2023: Hoy tuvimos la segunda reunion, ayudamos entre todos a la creación de ramas. Los que asistieron fueron:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+Kiara Parisi Nakayama - Team Developer
+Maria Belen Colado - Team Developer
+Cristina Coradini - Team Developer
+María Victoria Cuevas Barea - Team Developer
+Mateo Otero - Team Developer
+
+30/08/2023: Hoy tuvimos la tercera reunion, realizamos en figma un prototipo de colores, diseño, y historias de usuario. Los que asistieron fueron:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+Kiara Parisi Nakayama - Team Developer
+Maria Belen Colado - Team Developer
+Cristina Coradini - Team Developer
+María Victoria Cuevas Barea - Team Developer
+
+Mateo Otero aviso que no iba  a asistir.
+
+01/09/2023: Propusimos entre todos distintos diseños, y nos quedamos con un diseño creado por uno de los integrantes, dividimos la creacion del header y el nav ya que como son todos en las paginas identicos preferimos separarnos en grupos para aprender. Los que asistieron fueron:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+Kiara Parisi Nakayama - Team Developer
+Maria Belen Colado - Team Developer
+Cristina Coradini - Team Developer
+María Victoria Cuevas Barea - Team Developer
+Mateo Otero - Team Developer
+
+Los grupos para las distintas creaciones que separamos fueron los siguientes...
+
+NAV:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+Kiara Parisi Nakayama - Team Developer
+Maria Belen Colado - Team Developer
+
+FOOTER:
+
+Cristina Coradini - Team Developer
+María Victoria Cuevas Barea - Team Developer
+Mateo Otero - Team Developer
+
+
+REUNIONES EN SUBGRUPOS:
+
+02/09/2023 (GRUPO NAV): Comenzamos con la creacion del nav y lo que nos falto es que sea responsive. Los que asistieron fueron:
+Noah Cassutti - SCRUM MASTER
+Santiago Nicolas Bertorello - Team Developer
+
+Belen Colado y Kiara Parisi justificaron su falta.
+
+
+
+
+
+
+
+
+
+
+
+
+
