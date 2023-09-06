@@ -49,16 +49,17 @@ María Victoria Cuevas Barea - Team Developer
 Mateo Otero - Team Developer
 
 
-REUNIONES EN SUBGRUPOS:
+**REUNIONES EN SUBGRUPOS:**
 
-02/09/2023 (GRUPO NAV): Comenzamos con la creacion del nav y lo que nos falto es que sea responsive. Los que asistieron fueron:
+_02/09/2023 (GRUPO NAV)_: Comenzamos con la creación del nav y lo que nos falto es que sea responsive. Los que asistieron fueron:
 Noah Cassutti - SCRUM MASTER
 Santiago Nicolas Bertorello - Team Developer
 
 Belen Colado y Kiara Parisi justificaron su falta.
 
+_03/09/2023 (GRUPO FOOTER)_: Coordinamos encuentro por meet entre Cristina y Victoria para revisar el código que desarrolló Mateo (lo envió antes de la reunión por grupo de wsp) En el código del footer se incluye formulario sin funcionalidad por el momento. No se trabajó responsive aún. Seguimos coordinando por wsp.
 
-
+__
 
 
 
