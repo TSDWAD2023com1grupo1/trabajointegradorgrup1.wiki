@@ -60,12 +60,12 @@ Belen Colado y Kiara Parisi justificaron su falta.
 
 _03/09/2023 (GRUPO FOOTER)_: Coordinamos encuentro por meet entre Cristina y Victoria para revisar el código que desarrolló Mateo (lo envió antes de la reunión por grupo de wsp) En el código del footer se incluye formulario sin funcionalidad por el momento. No se trabajó responsive aún. Seguimos coordinando por wsp.
 
-_01/09/2023 (GRUPO FOOTER)_: Coordinamos para encuentro por meet, participa todo el equipo, Cristina, Victoria y Mateo. Trabajamos sobre el footer para hacerlo responsive. Creamos una mediaqueries para dispositivos de 768px o menos, sumamos flex direction column para que los elementos se distribuyan uno sobre el otro al disminuir el tamaño de dispositivo. Seguimos mejorando el código.
+_07/09/2023 (GRUPO FOOTER)_: Coordinamos para encuentro por meet, participa todo el equipo, Cristina, Victoria y Mateo. Trabajamos sobre el footer para hacerlo responsive. Creamos una mediaqueries para dispositivos de 768px o menos, sumamos flex direction column para que los elementos se distribuyan uno sobre el otro al disminuir el tamaño de dispositivo. Seguimos mejorando el código.
 
 **# SUBGRUPO LANDING PAGE**
 Equipo conformado por María Belén Colado y María Victoria Cuevas Barea
 
-_02/09/2023_:
+_02/09/2023_: Nos reunimos con el objetivo de definir secciones del body para comenzar a escribir código. Nuestra landing page será de 3 secciones: La primera 
 
 _03/09/2023_:
 
